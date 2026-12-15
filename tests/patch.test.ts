@@ -251,7 +251,7 @@ describe("patching across two containers", () => {
     const input = (work.children[1] as HTMLElement).querySelector("input");
 
     split.patch(rows("a", "b"), 1);
-    expect(pile.children[0]?.contains(input as Node)).toBe(true);
+    expect(pile.children[0]?.contains(input)).toBe(true);
   });
 
   it("carries a row back the other way", () => {
